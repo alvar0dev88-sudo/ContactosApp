@@ -1,0 +1,23 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.AppContactos" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primario</item>
+        <item name="colorOnPrimary">@color/enPrimario</item>
+        <item name="colorPrimaryContainer">@color/contenedorPrimario</item>
+        <item name="colorOnPrimaryContainer">@color/enContenedorPrimario</item>
+        <item name="colorSecondary">@color/secundario</item>
+        <item name="colorOnSecondary">@color/enSecundario</item>
+        <item name="colorSecondaryContainer">@color/contenedorSecundario</item>
+        <item name="colorOnSecondaryContainer">@color/enContenedorSecundario</item>
+        <item name="colorError">@color/error</item>
+        <item name="colorOnError">@color/enError</item>
+        <item name="colorErrorContainer">@color/contenedorError</item>
+        <item name="colorOnErrorContainer">@color/enContenedorError</item>
+        <item name="android:colorBackground">@color/fondo</item>
+        <item name="colorOnBackground">@color/enFondo</item>
+        <item name="colorSurface">@color/superficie</item>
+        <item name="colorOnSurface">@color/enSuperficie</item>
+        <item name="colorSurfaceVariant">@color/varianteSuperficie</item>
+        <item name="colorOnSurfaceVariant">@color/enVarianteSuperficie</item>
+        <item name="colorOutline">@color/borde</item>
+    </style>
+</resources>

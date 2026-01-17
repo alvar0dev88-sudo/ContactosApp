@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="negro">#FF000000</color>
+    <color name="blanco">#FFFFFFFF</color>
+    <color name="primario">#A0C9FF</color>
+    <color name="enPrimario">#003258</color>
+    <color name="contenedorPrimario">#00497D</color>
+    <color name="enContenedorPrimario">#D2E4FF</color>
+    <color name="secundario">#B8C8DD</color>
+    <color name="enSecundario">#283141</color>
+    <color name="contenedorSecundario">#3F4759</color>
+    <color name="enContenedorSecundario">#D4E4F9</color>
+    <color name="error">#FFB4AB</color>
+    <color name="enError">#690005</color>
+    <color name="contenedorError">#93000A</color>
+    <color name="enContenedorError">#FFDAD6</color>
+    <color name="fondo">#1A1C1E</color>
+    <color name="enFondo">#E2E2E6</color>
+    <color name="superficie">#1A1C1E</color>
+    <color name="enSuperficie">#C2C7CF</color>
+    <color name="varianteSuperficie">#42474E</color>
+    <color name="enVarianteSuperficie">#C2C7CF</color>
+    <color name="borde">#8C9199</color>
+</resources>

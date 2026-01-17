@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Agenda Contactos</string>
+    <string name="hint_email">Correo electrónico</string>
+    <string name="hint_pass">Contraseña</string>
+    <string name="btn_login">Iniciar Sesión</string>
+    <string name="btn_guardar">Guardar</string>
+    <string name="menu_export">Exportar a JSON</string>
+    <string name="btn_update_contact">Actualizar Contacto</string>
+</resources>
